@@ -1,6 +1,6 @@
-# PDF ⇄ Image Studio
+# Pagefold
 
-Browser-only tool that turns PDF pages into images, compresses images, edits them (rotate, crop, document filters/adjustments), and builds a PDF again. Everything runs locally in the browser — no uploads. Installable as an offline PWA.
+Pagefold is a browser-only PDF &amp; image converter that turns PDF pages into images, compresses and edits them (rotate, crop, document filters/adjustments), and builds a PDF again. Everything runs locally in the browser — no uploads. Installable as an offline PWA.
 
 ## Features
 

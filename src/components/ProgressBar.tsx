@@ -1,7 +1,7 @@
-import { useStudio } from '../lib/store';
+import { usePagefold } from '../lib/store';
 
 export default function ProgressBar() {
-  const s = useStudio();
+  const s = usePagefold();
   if (!s.progress) return null;
   const pct = s.progress.pct;
   return (

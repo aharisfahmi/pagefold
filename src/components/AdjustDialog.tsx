@@ -5,7 +5,7 @@ import {
   resetAdjustEditor, setAdjustCompare, setAdjustValue
 } from '../lib/adjustSession';
 import { applyDocumentFilter } from '../lib/filters';
-import { state, useStudio } from '../lib/store';
+import { state, usePagefold } from '../lib/store';
 import type { AdjustKey, AdjustSession } from '../lib/types';
 
 function AdjustBody({ session }: { session: AdjustSession }) {
@@ -150,7 +150,7 @@ function AdjustBody({ session }: { session: AdjustSession }) {
 }
 
 export default function AdjustDialog() {
-  const s = useStudio();
+  const s = usePagefold();
   if (!s.adjust) return null;
   return <AdjustBody session={s.adjust} />;
 }

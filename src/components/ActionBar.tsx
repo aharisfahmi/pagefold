@@ -1,8 +1,8 @@
 import { runPipeline } from '../lib/pipeline';
-import { useStudio } from '../lib/store';
+import { usePagefold } from '../lib/store';
 
 export default function ActionBar() {
-  const s = useStudio();
+  const s = usePagefold();
   const images = s.items.filter((it) => it.kind === 'image').length;
   const pdfs = s.items.filter((it) => it.kind === 'pdf').length;
   const totalImages = s.items.reduce(

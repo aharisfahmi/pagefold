@@ -1,9 +1,9 @@
 import { downloadZip } from '../lib/pipeline';
-import { useStudio } from '../lib/store';
+import { usePagefold } from '../lib/store';
 import { fmtBytes } from '../lib/util';
 
 export default function OutputsPanel() {
-  const s = useStudio();
+  const s = usePagefold();
   if (!s.outputs.length) return null;
   const info = s.outputsInfo || { originalTotal: 0, finalTotal: 0 };
   const { originalTotal, finalTotal } = info;

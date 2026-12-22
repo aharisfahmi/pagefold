@@ -109,7 +109,7 @@ export interface AdjustSession {
   showOriginal: boolean;
 }
 
-export interface StudioState {
+export interface PagefoldState {
   items: Item[];
   stage1: boolean;
   renderDpi: number;

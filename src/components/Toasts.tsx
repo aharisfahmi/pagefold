@@ -1,7 +1,7 @@
-import { useStudio } from '../lib/store';
+import { usePagefold } from '../lib/store';
 
 export default function Toasts() {
-  const s = useStudio();
+  const s = usePagefold();
   return (
     <div className="toasts" id="toasts" aria-live="polite">
       {s.toasts.map((t) => (

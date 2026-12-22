@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from 'react';
-import type { StudioState, ToastMessage } from './types';
+import type { PagefoldState, ToastMessage } from './types';
 
-export const state: StudioState = {
+export const state: PagefoldState = {
   items: [],
   stage1: true,
   renderDpi: 150,
@@ -48,7 +48,7 @@ function getVersion(): number {
   return version;
 }
 
-export function useStudio(): StudioState {
+export function usePagefold(): PagefoldState {
   useSyncExternalStore(subscribe, getVersion, getVersion);
   return state;
 }

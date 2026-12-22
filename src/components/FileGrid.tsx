@@ -2,7 +2,7 @@ import { formatLabel, fmtBytes } from '../lib/util';
 import { entryDims } from '../lib/entry';
 import { clearAll, moveItem, movePage, removeItem, setAllCompress, setCompress } from '../lib/files';
 import { beginReorder } from '../lib/reorder';
-import { pdfRenderKey, state, useStudio } from '../lib/store';
+import { pdfRenderKey, state, usePagefold } from '../lib/store';
 import { SlotBadge } from './Badges';
 import DragHandle from './DragHandle';
 import { EditBadge, EditButtons, FilterSelect } from './EntryBits';
@@ -147,7 +147,7 @@ function PdfCard({ item, first, last }: { item: PdfItem; first: boolean; last: b
 }
 
 export default function FileGrid() {
-  const s = useStudio();
+  const s = usePagefold();
   if (!s.items.length) return null;
   const count = s.items.reduce((n, it) => n + (it.kind === 'image' ? 1 : (s.stage1 && it.pages.length ? it.pages.length : 0)), 0);
   return (

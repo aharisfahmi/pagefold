@@ -16,9 +16,9 @@ export default defineConfig({
       },
 
       manifest: {
-        name: 'PDF ⇄ Image Studio',
-        short_name: 'PDF ⇄ Image',
-        description: 'Convert PDF pages to images, compress them, and build a PDF again — entirely in your browser.',
+        name: 'Pagefold',
+        short_name: 'Pagefold',
+        description: 'Pagefold converts PDF pages to images, compresses and edits them, and builds a PDF again — entirely in your browser.',
         theme_color: '#4f46e5',
         background_color: '#f4f6fb',
       },

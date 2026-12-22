@@ -7,7 +7,7 @@ import {
   setCropAspect, setCropDisplay, setCropRect
 } from '../lib/cropSession';
 import { sourceHeight, sourceWidth } from '../lib/image';
-import { state, useStudio } from '../lib/store';
+import { state, usePagefold } from '../lib/store';
 import { normRot } from '../lib/util';
 import type { CropRect, CropSession } from '../lib/types';
 
@@ -236,7 +236,7 @@ function CropBody({ session }: { session: CropSession }) {
 }
 
 export default function CropDialog() {
-  const s = useStudio();
+  const s = usePagefold();
   if (!s.crop) return null;
   return <CropBody session={s.crop} />;
 }

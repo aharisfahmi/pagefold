@@ -154,7 +154,7 @@ export async function buildPdf(parts: PdfPart[], settings: PageSettings, title =
   }
   if (!added) throw new Error('The output PDF would have no pages.');
   out.setTitle(title || 'result');
-  out.setProducer('PDF ⇄ Image Studio');
-  out.setCreator('PDF ⇄ Image Studio');
+  out.setProducer('Pagefold');
+  out.setCreator('Pagefold');
   return await out.save();
 }

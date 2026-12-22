@@ -1,10 +1,10 @@
 import { requestAllRenders } from '../lib/rendering';
 import { scheduleLiveStats } from '../lib/stats';
-import { bump, clearOutputs, state, useStudio } from '../lib/store';
-import type { StudioState } from '../lib/types';
+import { bump, clearOutputs, state, usePagefold } from '../lib/store';
+import type { PagefoldState } from '../lib/types';
 
 export default function Stages() {
-  const s: StudioState = useStudio();
+  const s: PagefoldState = usePagefold();
   const s1 = s.stage1;
   const s2 = s.stage2;
   const s3 = s.stage3;
