@@ -2,8 +2,12 @@ import { VitePWA } from 'vite-plugin-pwa';
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
+// Base path, e.g. "/pagefold/" when hosted on GitHub Pages project sites.
+const base = process.env.BASE_PATH || '/';
+
 // https://vitejs.dev/config/
 export default defineConfig({
+  base,
   plugins: [
     react(),
     VitePWA({
@@ -19,6 +23,8 @@ export default defineConfig({
         name: 'Pagefold',
         short_name: 'Pagefold',
         description: 'Pagefold converts PDF pages to images, compresses and edits them, and builds a PDF again — entirely in your browser.',
+        start_url: base,
+        scope: base,
         theme_color: '#4f46e5',
         background_color: '#f4f6fb',
       },
