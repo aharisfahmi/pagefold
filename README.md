@@ -1,0 +1,26 @@
+# PDF ⇄ Image Studio
+
+Browser-only tool that turns PDF pages into images, compresses images, edits them (rotate, crop, document filters/adjustments), and builds a PDF again. Everything runs locally in the browser — no uploads. Installable as an offline PWA.
+
+## Features
+
+- **PDF → Images**: render each PDF page at 96/150/200/300 DPI as JPEG or PNG.
+- **Compress images**: JPEG/WebP, quality slider, optional max edge; keeps the original when re-encoding would be larger.
+- **Images → PDF**: combine results in order as Fit/A4/US Letter, auto/portrait/landscape, with margins, contain/cover fit, and auto-landscape for wide images.
+- **Editing**: per-card rotate, crop (aspect presets, handles, rotate), and 12 document filter presets plus a full "Filter & adjustments" dialog (brightness, contrast, saturation, sharpness, warmth, threshold).
+- **Ordering**: drag handles or arrow buttons reorder files and individual PDF pages; order is preserved when re-rendering PDFs at a new DPI.
+- **Output**: PDF, individual images, or a ZIP archive.
+
+## Stack
+
+React 19 + TypeScript + Vite, `pdfjs-dist` for rendering, `pdf-lib` for PDF building, `fflate` for ZIP, `vite-plugin-pwa` for offline support. pdf.js worker/assets are bundled locally so the app works fully offline.
+
+## Commands
+
+```bash
+pnpm install
+pnpm dev       # local dev server
+pnpm build     # type-check + production build (generates PWA service worker)
+pnpm preview   # serve the production build
+pnpm lint
+```
