@@ -2,6 +2,8 @@
 
 Pagefold is a browser-only PDF &amp; image converter that turns PDF pages into images, compresses and edits them (rotate, crop, document filters/adjustments), and builds a PDF again. Everything runs locally in the browser — no uploads. Installable as an offline PWA.
 
+**Live app:** https://aharisfahmi.github.io/pagefold/
+
 ## Features
 
 - **PDF → Images**: render each PDF page at 96/150/200/300 DPI as JPEG or PNG.
@@ -24,3 +26,14 @@ pnpm build     # type-check + production build (generates PWA service worker)
 pnpm preview   # serve the production build
 pnpm lint
 ```
+
+## Deployment
+
+Pushing to `main` builds and publishes the app to GitHub Pages via `.github/workflows/deploy.yml`. The Pages build uses a subpath base (`BASE_PATH=/pagefold/`), so absolute asset references resolve correctly:
+
+```bash
+BASE_PATH=/pagefold/ pnpm build   # when building for a project site
+```
+
+The PWA manifest `start_url`/`scope` and the service worker scope follow the same base path, and the app keeps working offline after the first visit.
+
